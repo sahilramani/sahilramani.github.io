@@ -1,51 +1,56 @@
 - company: NVIDIA
-  period: July 2025 - Present
+  period: Jul 2025 - Present
   location: Santa Clara, CA
-  title: Senior Software Engineer
+  title: Principal Engineer
   sub: AI for Games
   bullets:
-    - Working on AI systems to improve game development workflows.
+    - Building synthetic data generation pipelines to train vision-language models for game development tasks.
+    - GPU kernel and neural rendering work for AI in game development.
+    - Promoted from Senior Software Engineer in Dec 2026.
 
 - company: Zoox Inc.
-  period: July 2023 - July 2025
+  period: Jul 2023 - Jul 2025
   location: Foster City, CA
-  title: Senior Software Engineer
-  sub: Neural Rendering & 3D Reconstruction
+  title: Senior Software Engineer & Tech Lead
+  sub: 3D Reconstruction & Simulation
   bullets:
-    - Led pioneering technical team implementing NeRF and Gaussian Splatting, significantly advancing training environment fidelity & diversity.
-    - Optimized 3D Simulation & Synthetic Data pipelines delivering 20% improvement in Zoox ML model performance.
-    - Developed comprehensive simulation quality metrics using FID, KL Divergence and SSIM to quantify and reduce sim-to-real gap.
+    - Owned NeRF and Gaussian Splatting training and deployment pipelines for the internal neural training simulator.
+    - Built diffusion-, NeRF- and Gaussian Splatting-augmented 3D reconstruction workflows that improved autonomous vehicle training environments by over 35% and cut iteration time 10x.
+    - Improved the 3D synthetic data pipeline, raising downstream ML model performance by 20% and expanding autonomy validation datasets.
+    - Created visual fidelity metrics (CMMD, FID, KL divergence, SSIM) to quantify the sim-to-real gap.
+    - Led a team of 4+ engineers and set its technical direction.
 
 - company: Unity Technologies
-  period: Aug 2019 - July 2023
-  location: Seattle, WA
-  title: Senior SWE / Engineering Manager
-  sub: Neural Rendering & Game Engine
+  period: Aug 2019 - Jun 2023
+  location: Bellevue, WA
+  title: Senior Software Engineer / Engineering Manager
+  sub: ML Lighting & Rendering
   bullets:
-    - Led R&D in Neural Rendering at Unity, developing AI-powered visual transformation technology featured in Unity Muse & Sentis.
-    - Engineered custom GPU kernels and ML operations, significantly improving training and inference performance.
-    - Led research team exploring ML applications for augmenting game lighting and rendering systems.
-    - Implemented GPU-accelerated tile-stitching for Unity's terrain system with zero latent allocations.
-  patent: Patent 18/144,734 - Interactive Asynchronous Tile-Based Terrain Generation
+    - Trained and deployed a neural rendering extension that changes a game's visual style, featured in Unity's Muse and Sentis product showcase.
+    - Trained a terrain generator model with the team and deployed it at real-time inference speed (about 8 ms).
+    - Wrote high-performance GPU kernels for ML inference that brought GAN inference latency under 4 ms.
+    - As engineering manager, led a research team applying ML to game lighting and rendering.
+    - Built zero-allocation, GPU-accelerated tile stitching for Unity Terrain.
+  patent: Patent Application 18/144,734 (US 2023/0360284 A1) - System and Method for Interactive Asynchronous Tile-Based Terrain Generation
 
 - company: Crystal Dynamics
   period: Nov 2014 - Aug 2019
   location: Redwood City, CA
-  title: Engine Lead, Future Projects
+  title: Engine Lead / Senior Software Engineer
   sub: Next-Gen Engine & Tooling
   bullets:
-    - Led next-generation engine and tooling R&D initiatives for AAA game development.
-    - Architected an innovative graph-based body animation morphing system for Marvel's Avengers.
-  patent: Patent #11189068 - Macro-based Electronic Map Editing
+    - Led engine and tooling R&D for AAA titles with $300M+ combined revenue and 10M+ players.
+    - Invented a graph-based animation morphing system for Marvel's Avengers that cut animator workload by 30% and improved visual quality.
+    - Ran a performance program that sped up the editor 20x and doubled rendering efficiency over two years.
+  patent: "Patent #11,189,068 - Macro-based Electronic Map Editing"
 
-- company: DreamWorks Animation
+- company: DreamWorks Dedicated Unit
   period: Mar 2013 - Oct 2014
   location: Bengaluru, India
-  title: Software Applications Engineer
+  title: Software Engineer
   sub: Animation & Rigging Tools
   bullets:
-    - Led development of award-winning animation and rigging toolset, enhancing artist workflows.
-    - Redesigned cache management system to significantly improve editor performance.
+    - Built animation and rigging tools used on four animated features, including How to Train Your Dragon 2, Mr. Peabody & Sherman and Penguins of Madagascar.
 
 - company: Microsoft
   period: Jul 2011 - Oct 2012
@@ -55,7 +60,7 @@
   bullets: []
 
 - company: Nokia Research Center
-  period: May 2012 - Jul 2012
+  period: May 2010 - Jul 2010
   location: Santa Monica, CA
   title: Research Intern, Mobile Experiences
   sub: ""
@@ -64,6 +69,6 @@
 - company: Yahoo!
   period: Jul 2006 - Jul 2009
   location: Bengaluru, India
-  title: Senior Systems Engineer
+  title: Systems Engineer / Senior Systems Engineer
   sub: ""
   bullets: []

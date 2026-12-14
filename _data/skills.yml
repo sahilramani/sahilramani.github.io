@@ -1,31 +1,35 @@
-- label: Neural Rendering & ML
+- label: Machine Learning
   pills:
     - PyTorch
     - CUDA
+    - Computer Vision
+    - Vision-Language Models
+    - Diffusion
     - NeRF
     - Gaussian Splatting
-    - Computer Vision
-    - Differentiable Rendering
+    - 3D Reconstruction
+    - Synthetic Data
+    - CMMD / FID / SSIM
 
-- label: Graphics
+- label: GPU & Performance
   pills:
+    - CUDA Kernels
+    - Compute Shaders
     - DirectX 12
     - Vulkan
     - Ray Tracing
-    - Compute Shaders
     - Shader Optimization
 
-- label: Game Engines
+- label: Engines & Tools
   pills:
+    - Proprietary AAA Engines
     - Unity
     - Unreal Engine
-    - Godot
-    - Custom Pipelines
 
 - label: Languages
   pills:
     - Python
-    - C++
+    - C/C++
     - C#
     - HLSL
     - Git
