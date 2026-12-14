@@ -120,7 +120,7 @@ nav_id: resume
     <div><div class="ra-label">Stack</div><div class="ra-pills">
       <span class="ra-pill">PyTorch</span><span class="ra-pill">CUDA</span><span class="ra-pill">C++</span><span class="ra-pill">Python</span><span class="ra-pill">HLSL</span><span class="ra-pill">Vulkan</span><span class="ra-pill">DX12</span><span class="ra-pill">Unity</span>
     </div></div>
-    <div><div class="ra-label">Patents</div><div class="ra-val">#11,189,068<br/>App. 18/144,734</div></div>
+    <div><div class="ra-label">Patents</div><div class="ra-val">#12,579,707<br/>#11,189,068</div></div>
     <div><div class="ra-label">Elsewhere</div><div class="ra-val"><a href="https://www.linkedin.com/in/sahilramani" rel="noreferrer">LinkedIn</a> &middot; <a href="https://github.com/{{ site.github_username }}" rel="noreferrer">GitHub</a></div></div>
     <div><div class="ra-label">Languages</div><div class="ra-val">English &middot; Hindi &middot; Kannada</div></div>
   </aside>
@@ -130,7 +130,7 @@ nav_id: resume
     <div class="r-section">
       <div class="r-section-head"><span class="r-section-num">01</span> Summary</div>
       <p class="r-summary">
-        Machine learning and GPU engineer with nearly <b>20 years</b> of experience, most recently shipping production ML for neural rendering, 3D reconstruction and real-time inference. Principal Engineer on <em>AI for Games</em> at NVIDIA, building synthetic data pipelines for vision-language models. Previously owned NeRF and Gaussian Splatting training and deployment at <b>Zoox</b>, and trained and deployed real-time neural rendering and terrain models at <b>Unity Technologies</b>, down to the GPU kernels they run on. One patent granted, one pending. Led R&amp;D teams at Zoox and Unity.
+        Machine learning and GPU engineer with nearly <b>20 years</b> of experience, most recently shipping production ML for neural rendering, 3D reconstruction and real-time inference. Principal Engineer on <em>AI for Games</em> at NVIDIA, building synthetic data pipelines for vision-language models. Previously owned NeRF and Gaussian Splatting training and deployment at <b>Zoox</b>, and trained and deployed real-time neural rendering and terrain models at <b>Unity Technologies</b>, down to the GPU kernels they run on. Two US patents. Led R&amp;D teams at Zoox and Unity.
       </p>
     </div>
 
@@ -188,14 +188,14 @@ nav_id: resume
       <div class="r-section-head"><span class="r-section-num">05</span> Patents &amp; Talks</div>
       <div class="r-patents">
         <div class="r-patent">
+          <div class="r-patent-num">&#10921; US PATENT #12,579,707</div>
+          <div class="r-patent-title">System and Method for Interactive Asynchronous Tile-Based Terrain Generation</div>
+          <div class="r-patent-meta">UNITY TECHNOLOGIES &middot; Granted Mar 2026 &middot; GPU-accelerated tile stitching with zero latent allocations</div>
+        </div>
+        <div class="r-patent">
           <div class="r-patent-num">&#10921; US PATENT #11,189,068</div>
           <div class="r-patent-title">Macro-based Electronic Map Editing</div>
           <div class="r-patent-meta">CRYSTAL DYNAMICS &middot; Granted Nov 2021 &middot; Workflow improvements for AAA game map editors</div>
-        </div>
-        <div class="r-patent">
-          <div class="r-patent-num">&#10921; US PATENT APPLICATION 18/144,734 &middot; PUB. US 2023/0360284 A1</div>
-          <div class="r-patent-title">System and Method for Interactive Asynchronous Tile-Based Terrain Generation</div>
-          <div class="r-patent-meta">UNITY TECHNOLOGIES &middot; Published Nov 2023 &middot; GPU-accelerated tile stitching with zero latent allocations</div>
         </div>
         <div class="r-patent">
           <div class="r-patent-num">&#9656; TALK &middot; IGDC 2023</div>

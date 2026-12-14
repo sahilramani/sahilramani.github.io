@@ -130,7 +130,7 @@ nav_id: about
     <div class="ap-cap">PORTRAIT &middot; <b>2024.05</b> &middot; SANTA CLARA, CA</div>
     <div class="ap-mini-grid">
       <div class="ap-mini"><div class="ap-mini-k"><em>~</em>20</div><div class="ap-mini-v">years shipping</div></div>
-      <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">patents &middot; one granted, one pending</div></div>
+      <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">patents granted</div></div>
       <div class="ap-mini"><div class="ap-mini-k">6</div><div class="ap-mini-v">companies</div></div>
       <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">dogs &middot; one shepherd, one samoyed</div></div>
     </div>

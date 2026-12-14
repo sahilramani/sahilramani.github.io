@@ -31,7 +31,7 @@
     - Wrote high-performance GPU kernels for ML inference that brought GAN inference latency under 4 ms.
     - As engineering manager, led a research team applying ML to game lighting and rendering.
     - Built zero-allocation, GPU-accelerated tile stitching for Unity Terrain.
-  patent: Patent Application 18/144,734 (US 2023/0360284 A1) - System and Method for Interactive Asynchronous Tile-Based Terrain Generation
+  patent: "Patent #12,579,707 - System and Method for Interactive Asynchronous Tile-Based Terrain Generation"
 
 - company: Crystal Dynamics
   period: Nov 2014 - Aug 2019
