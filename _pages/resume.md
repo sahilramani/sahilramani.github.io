@@ -103,7 +103,7 @@ nav_id: resume
   <div class="resume-page-hero-inner">
     <div class="eyebrow">// DOCUMENT &middot; CV &middot; {{ site.time | date: '%Y.%m' }}</div>
     <h1 class="resume-page-hero-title">Sahil <em>Ramani</em></h1>
-    <p class="resume-page-hero-sub">Senior Software Engineer &middot; <b>AI for Game Development</b> &middot; Neural Rendering, 3D Reconstruction &amp; Simulation</p>
+    <p class="resume-page-hero-sub">Principal Engineer &middot; <b>AI for Games</b> &middot; ML Systems, Neural Rendering, Synthetic Data &amp; 3D Reconstruction</p>
     <div class="page-hero-meta">
       <span class="chip">Santa Clara, CA &middot; PST</span>
       <span class="chip"><a href="mailto:{{ site.email }}">{{ site.email }}</a></span>
@@ -114,13 +114,14 @@ nav_id: resume
 
 <section class="resume-wrap">
   <aside class="resume-aside">
-    <div><div class="ra-label">Now</div><div class="ra-val">Senior SWE @ <a href="https://www.nvidia.com" rel="noreferrer">NVIDIA</a><br/>AI for Games</div></div>
+    <div><div class="ra-label">Now</div><div class="ra-val">Principal Engineer @ <a href="https://www.nvidia.com" rel="noreferrer">NVIDIA</a><br/>AI for Games</div></div>
     <div><div class="ra-label">Based</div><div class="ra-val">Santa Clara, CA &middot; PST</div></div>
     <div><div class="ra-label">Education</div><div class="ra-val">MS CS &middot; USC '11<br/>BE CS &middot; BMS '06</div></div>
     <div><div class="ra-label">Stack</div><div class="ra-pills">
       <span class="ra-pill">PyTorch</span><span class="ra-pill">CUDA</span><span class="ra-pill">C++</span><span class="ra-pill">Python</span><span class="ra-pill">HLSL</span><span class="ra-pill">Vulkan</span><span class="ra-pill">DX12</span><span class="ra-pill">Unity</span>
     </div></div>
-    <div><div class="ra-label">Patents</div><div class="ra-val">18/144,734<br/>#11,189,068</div></div>
+    <div><div class="ra-label">Patents</div><div class="ra-val">#11,189,068<br/>App. 18/144,734</div></div>
+    <div><div class="ra-label">Elsewhere</div><div class="ra-val"><a href="https://www.linkedin.com/in/sahilramani" rel="noreferrer">LinkedIn</a> &middot; <a href="https://github.com/{{ site.github_username }}" rel="noreferrer">GitHub</a></div></div>
     <div><div class="ra-label">Languages</div><div class="ra-val">English &middot; Hindi &middot; Kannada</div></div>
   </aside>
 
@@ -129,7 +130,7 @@ nav_id: resume
     <div class="r-section">
       <div class="r-section-head"><span class="r-section-num">01</span> Summary</div>
       <p class="r-summary">
-        Machine learning engineer and computer vision specialist with <b>15+ years</b> of experience deploying production ML systems. Working on <em>AI for Game Development</em> at NVIDIA. Previously led neural rendering and terrain generation at <b>Unity Technologies</b>, and architected 3D reconstruction workflows for autonomous vehicles at <b>Zoox</b>. Proven track record leading R&amp;D teams with expertise in optimizing ML systems for real-time applications.
+        Machine learning and GPU engineer with nearly <b>20 years</b> of experience, most recently shipping production ML for neural rendering, 3D reconstruction and real-time inference. Principal Engineer on <em>AI for Games</em> at NVIDIA, building synthetic data pipelines for vision-language models. Previously owned NeRF and Gaussian Splatting training and deployment at <b>Zoox</b>, and trained and deployed real-time neural rendering and terrain models at <b>Unity Technologies</b>, down to the GPU kernels they run on. One patent granted, one pending. Led R&amp;D teams at Zoox and Unity.
       </p>
     </div>
 
@@ -184,17 +185,22 @@ nav_id: resume
     </div>
 
     <div class="r-section">
-      <div class="r-section-head"><span class="r-section-num">05</span> Patents</div>
+      <div class="r-section-head"><span class="r-section-num">05</span> Patents &amp; Talks</div>
       <div class="r-patents">
-        <div class="r-patent">
-          <div class="r-patent-num">&#10921; US PATENT 18/144,734</div>
-          <div class="r-patent-title">Interactive Asynchronous Tile-Based Terrain Generation</div>
-          <div class="r-patent-meta">UNITY TECHNOLOGIES &middot; GPU-accelerated tile stitching with zero latent allocations</div>
-        </div>
         <div class="r-patent">
           <div class="r-patent-num">&#10921; US PATENT #11,189,068</div>
           <div class="r-patent-title">Macro-based Electronic Map Editing</div>
-          <div class="r-patent-meta">CRYSTAL DYNAMICS &middot; Workflow innovations for AAA game map editors</div>
+          <div class="r-patent-meta">CRYSTAL DYNAMICS &middot; Granted Nov 2021 &middot; Workflow improvements for AAA game map editors</div>
+        </div>
+        <div class="r-patent">
+          <div class="r-patent-num">&#10921; US PATENT APPLICATION 18/144,734 &middot; PUB. US 2023/0360284 A1</div>
+          <div class="r-patent-title">System and Method for Interactive Asynchronous Tile-Based Terrain Generation</div>
+          <div class="r-patent-meta">UNITY TECHNOLOGIES &middot; Published Nov 2023 &middot; GPU-accelerated tile stitching with zero latent allocations</div>
+        </div>
+        <div class="r-patent">
+          <div class="r-patent-num">&#9656; TALK &middot; IGDC 2023</div>
+          <div class="r-patent-title">ML &amp; You</div>
+          <div class="r-patent-meta">INDIA GAME DEVELOPER CONFERENCE &middot; Machine learning for games</div>
         </div>
       </div>
     </div>

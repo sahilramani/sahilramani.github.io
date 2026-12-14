@@ -129,8 +129,8 @@ nav_id: about
     </div>
     <div class="ap-cap">PORTRAIT &middot; <b>2024.05</b> &middot; SANTA CLARA, CA</div>
     <div class="ap-mini-grid">
-      <div class="ap-mini"><div class="ap-mini-k">15<em>+</em></div><div class="ap-mini-v">years shipping</div></div>
-      <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">patents granted</div></div>
+      <div class="ap-mini"><div class="ap-mini-k"><em>~</em>20</div><div class="ap-mini-v">years shipping</div></div>
+      <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">patents &middot; one granted, one pending</div></div>
       <div class="ap-mini"><div class="ap-mini-k">6</div><div class="ap-mini-v">companies</div></div>
       <div class="ap-mini"><div class="ap-mini-k">2</div><div class="ap-mini-v">dogs &middot; one shepherd, one samoyed</div></div>
     </div>
@@ -140,7 +140,7 @@ nav_id: about
     <div class="seyebrow">// long-form</div>
     <h2 class="stitle">The <em>human</em> in the loop</h2>
     <p>Hi, I'm Sahil. I build <em>AI for game development</em> at <b>NVIDIA</b> &mdash; the slice of the field where neural networks meet real-time graphics, and where the tools that ship with games become as interesting as the games themselves.</p>
-    <p>I've spent the last fifteen-or-so years moving between graphics, game engines, and machine learning. Shipped engine tech at <b>Crystal Dynamics</b> and <b>DreamWorks</b>, led neural-rendering R&amp;D at <b>Unity</b>, and built 3D reconstruction pipelines for self-driving at <b>Zoox</b> before landing at NVIDIA. Two patents along the way, and a deep conviction that the most interesting problems live at the <em>seam</em> between disciplines.</p>
+    <p>I've spent the last twenty-or-so years moving between graphics, game engines, and machine learning. Shipped engine tech at <b>Crystal Dynamics</b> and <b>DreamWorks</b>, led neural-rendering R&amp;D at <b>Unity</b>, and built 3D reconstruction pipelines for self-driving at <b>Zoox</b> before landing at NVIDIA. Two patents along the way, and a deep conviction that the most interesting problems live at the <em>seam</em> between disciplines.</p>
     <p>Outside of work I'm a gamer, an amateur photographer, and a proud dog dad &mdash; we live with a <b>Swiss Shepherd</b> and a <b>Samoyed mix</b> who keep me honest about going outside. Most weekends involve a hike with them and my wife. The rest is reading, tinkering with a Jetson Nano in the garage, and the occasional long walk to think a problem through.</p>
     <p>I have <em>OCPD</em>, which is the version of obsessive-compulsive personality that runs on <strong>need-to-control</strong> rather than <strong>need-to-perform-rituals</strong>. It's been the engine behind a lot of what I've shipped &mdash; the diligence, the documentation, the unwillingness to leave something half-baked &mdash; and it's been the thing I've had to actively manage so it doesn't <a href="{{ '/2023/05/living-with-ocpd/' | relative_url }}">burn me out</a>. I write about it openly because more engineers have it than admit it.</p>
     <p>This site is where I write the things I want to remember &mdash; engineering notes, half-formed ideas, and the occasional essay on something more personal. <em>Random access</em>, no particular order. The learning happens in public.</p>
